@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ 
+
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+<style>
+ * {
+            margin: 0;
+            padding: 10;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items:center;
+            height: 100vh;
+            background: linear-gradient(135deg, #6876b3, #764ba2);
+        }
+
+        .login-box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+             border-radius : green;
+             border: color(
+               blue);
+             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            width: 300px;
+            height: 250px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        input[type="text"],
+        input[type="password"] 
+        {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #cccccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+             background: #d85a5a;
+        }
+
+
+         .extra {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .extra a {
+            text-decoration: none;
+            color: #667eea;
+        }
+
+        .extra a:hover {
+            text-decoration: underline;
+        }
+
+</style>
+
+</body>
+</head>
+
+
+<head>
+<body>
+
+    <div class="login-box">
+
+ <h2>Login</h2>
+
+  <script>
+function redirectToHome() {
+  window.location.href = "home nagpur division.html";
+}
+</script>
+
+
+
+<form onsubmit="login(); return false;">
+  <input type="text" id="username" placeholder="Username" required>
+  <input type="password" id="password" placeholder="Password" required>
+  <button type="submit">Login</button>
+</form>
+
+<script>
+function login() {
+  var user = document.getElementById("username").value;
+  var pass = document.getElementById("password").value;
+
+  if(user === "admin" && pass === "12345678") {
+    window.location.href = "home nagpur division.html";
+  } else {
+    alert("Invalid login details");
+  }
+}
+</script>
+
+
+</head>
+
+    
+</body>
+</html>
+
+
+    
